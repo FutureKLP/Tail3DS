@@ -1,0 +1,10 @@
+*.cia
+*.cxi
+*.3dsx
+*.elf
+*.o
+build/
+.env
+*.key
+*.pem
+secrets/
