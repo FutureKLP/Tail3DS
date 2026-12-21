@@ -1,0 +1,2 @@
+# Acceptance tests
+Host: routing classification, TCP/UDP semantics, reconnect/backoff, malformed packets, credential redaction. Target: install CIA via FBI, launch, login, reboot, sleep/wake, Wi-Fi change, disable/uninstall and normal networking. Verify ACL deny cases, no routing loops and no credential leaks. External hotspot: unmodified Moonlight connects to Sunshine, video/audio/input work; record latency, throughput, CPU/memory and stability. Test failure recovery before enabling autostart. Hardware results must be supplied by a tester, not inferred from CI.
