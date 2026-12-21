@@ -1,0 +1,2 @@
+# Dependencies
+libts3ds: https://github.com/cadl/libts3ds, pinned to dd700edda8298c13e0bb01f4a112f08fdc268e31 (DSSH reference revision). MIT; preserve all nested notices. Use scripts/fetch-libts3ds.sh to obtain full recursive checkout. DSSH (https://github.com/Fishason/DSSH) is an MIT reference for lifecycle and CIA packaging, not a required dependency. Do not import SSH, fonts or dictionaries unnecessarily. Audit all nested licenses before distribution.
